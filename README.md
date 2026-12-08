@@ -1,4 +1,10 @@
-# AgentRoute — Qwen3-1.7B evidence study
+# AgentRoute
+
+The repository contains implementations, experiment drivers and measured results for answer-aware communication between language-model agents.
+
+[Multi-model scripts, evidence and verification instructions](experiments/multimodel/README.md) · [Historical data releases](https://github.com/smfatima3/AgentRoute/releases)
+
+## Historical Qwen3-1.7B study (November 2026)
 
 Reproducible multi-agent reasoning experiments with deterministic answer-aware communication, matched dense/no-communication controls, and SafeSieve, CARD, SelfOrg and AgentNet adaptations.
 
